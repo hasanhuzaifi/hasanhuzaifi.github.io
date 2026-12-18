@@ -1,0 +1,26 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Peta Pembangunan Manusia Indonesia — Hasan Huzaifi</title><meta name="description" content="Memetakan pola pembangunan manusia 514 kabupaten/kota Indonesia dari data BPS, mengelompokkan daerah serupa, dan menguji prediksi kategori IPM.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/style.css"></head><body>
+<nav><div class="wrap"><a href="../index.html"><b>HH.</b></a><ul><li><a href="../index.html#tentang">Tentang</a></li><li><a href="../index.html#unggulan">Unggulan</a></li><li><a href="../index.html#kuliah">Proyek</a></li><li><a href="../index.html#organisasi">Organisasi</a></li><li><a href="../index.html#matkul">Mata Kuliah</a></li><li><a href="../index.html#skill">Skill</a></li><li><a href="../index.html#kontak">Kontak</a></li></ul></div></nav>
+<main class="wrap doc"><a class="back" href="../index.html#unggulan">← Semua proyek</a>
+<div class="dh-row"><img class="mascot mascot-doc" src="../img/mascot/formal-happy.png" alt="" aria-hidden="true"><div><p class="tag">Data Mining · Analisis 514 kabupaten/kota</p><h1 class="dh">Peta Pembangunan Manusia Indonesia</h1></div></div><p class="lead">Memetakan pola pembangunan manusia 514 kabupaten/kota Indonesia dari data BPS, mengelompokkan daerah serupa, dan menguji prediksi kategori IPM.</p>
+<dl class="meta"><div><dt>Peran</dt><dd>Anggota tim bertiga (Firdaus Dewansyah, Satria Zaki Mahendrata): pengolahan data, pemodelan, dan penyusunan laporan.</dd></div><div><dt>Periode</dt><dd>2026</dd></div></dl>
+<div class="chips"><span>Python</span><span>pandas</span><span>scikit-learn</span><span>K-Means</span><span>Decision Tree</span><span>Naive Bayes</span><span>Apriori/FP-Growth</span></div>
+<h2>Latar belakang</h2><p>Indeks Pembangunan Manusia (IPM) menunjukkan ketimpangan antardaerah di Indonesia, tetapi pola dan pendorongnya perlu diuraikan secara sistematis dari data resmi BPS.</p>
+<h2>Fitur</h2><ul><li>Data IPM, angka harapan hidup, lama sekolah, pengeluaran per kapita, dan indeks gender dari BPS; diperkaya data pengangguran, kemiskinan, dan sanitasi</li><li>10 teknik: analisis korelasi, eksplorasi data, K-Means, hierarchical clustering (single/complete/average linkage), KNN, Naive Bayes, Decision Tree, Apriori, FP-Growth</li><li>Segmentasi 4 klaster daerah berdasarkan tingkat pembangunan</li><li>Infografis dan laporan akhir lengkap dengan abstrak dan kesimpulan</li></ul>
+<h2>Hasil dan verifikasi</h2><ul><li>Korelasi IPM terkuat: rata-rata lama sekolah (0,86) dan pengeluaran per kapita (0,85)</li><li>K-Means k=4: rata-rata IPM klaster 81,0 / 72,7 / 68,2 / 52,0; klaster terendah (17 daerah) seluruhnya di Maluku-Papua</li><li>Akurasi klasifikasi: KNN 0,93, Decision Tree 0,91, Naive Bayes 0,90</li><li>Apriori dan FP-Growth menghasilkan 191 itemset dan 167 aturan asosiasi yang sama</li></ul><h2>Dokumentasi</h2><ul><li>Dosen pengampu: Dr. Ir. Diva Kurnianingtyas, S.Kom. (Penambangan Data).</li></ul>
+<h2>Galeri</h2><div class="gal"><figure class="rv"><a href="../img/ipm-pembangunan-manusia/01.jpg"><img src="../img/ipm-pembangunan-manusia/01.jpg" alt="Infografis Peta Pembangunan Manusia 514 Kabupaten/Kota." loading="lazy"></a><figcaption>Infografis Peta Pembangunan Manusia 514 Kabupaten/Kota.</figcaption></figure><figure class="rv"><a href="../img/ipm-pembangunan-manusia/02.jpg"><img src="../img/ipm-pembangunan-manusia/02.jpg" alt="Analisis lengkap: sebaran, korelasi, klaster, dan akurasi model." loading="lazy"></a><figcaption>Analisis lengkap: sebaran, korelasi, klaster, dan akurasi model.</figcaption></figure></div>
+<div class="pn"><a href="cybergear.html">← CyberGear E-Commerce</a><a href="poster-data-mining.html">Poster Data Mining BPS →</a></div></main><footer><div class="wrap">© 2026 Hasan Huzaifi</div></footer><script>
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add("in")),{threshold:.1});
+document.querySelectorAll(".rv").forEach(el=>io.observe(el));
+const m=document.querySelector(".mascot-float"), bubble=document.getElementById("say");
+if(m&&bubble){
+  const po=new IntersectionObserver(e=>e.forEach(x=>{
+    if(x.isIntersecting){const t=x.target.dataset.say;if(t){bubble.textContent=t;bubble.classList.add("show");m.classList.add("poked");}}
+    else{m.classList.remove("poked");}
+  }),{threshold:.55});
+  document.querySelectorAll(".poke-target").forEach(el=>po.observe(el));
+}
+</script></body></html>
