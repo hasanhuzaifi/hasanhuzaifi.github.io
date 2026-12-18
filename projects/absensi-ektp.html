@@ -1,15 +1,43 @@
 <!doctype html><html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Absensi IoT e-KTP — Hasan Huzaifi</title><meta name="description" content="Absensi berbasis kartu e-KTP: ESP32 + RC522 mengirim pindaian lewat MQTT ke Node-RED dan API Laravel.">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,800&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Instrument+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/style.css"></head><body>
-<nav><div class="wrap"><a href="../index.html"><b>HH.</b></a><ul><li><a href="../index.html#unggulan">Unggulan</a></li><li><a href="../index.html#kuliah">Proyek</a></li><li><a href="../index.html#organisasi">Organisasi</a></li><li><a href="../index.html#skill">Skill</a></li><li><a href="../index.html#kontak">Kontak</a></li></ul></div></nav>
+<svg class="defs"><filter id="wobble"><feTurbulence type="fractalNoise" baseFrequency="0.012" numOctaves="2" result="n" seed="7"/><feDisplacementMap in="SourceGraphic" in2="n" scale="6"/></filter></svg>
+<nav><div class="wrap"><a href="../index.html"><b>HH.</b></a><ul><li><a href="../index.html#tentang">Tentang</a></li><li><a href="../index.html#unggulan">Unggulan</a></li><li><a href="../index.html#kuliah">Proyek</a></li><li><a href="../index.html#organisasi">Organisasi</a></li><li><a href="../index.html#matkul">Mata Kuliah</a></li><li><a href="../index.html#skill">Skill</a></li><li><a href="../index.html#kontak">Kontak</a></li></ul></div></nav>
 <main class="wrap doc"><a class="back" href="../index.html#unggulan">← Semua proyek</a>
-<p class="tag">IoT · Kelompok 4</p><h1 class="dh">Absensi IoT e-KTP</h1><p class="lead">Absensi berbasis kartu e-KTP: ESP32 + RC522 mengirim pindaian lewat MQTT ke Node-RED dan API Laravel.</p>
+<div class="dh-row"><svg class="mascot mascot-doc happy" viewBox="0 0 100 124" aria-hidden="true">
+<g class="body"><rect x="30" y="64" width="40" height="52" rx="18"/></g>
+<g class="arm"><rect x="47" y="70" width="10" height="38" rx="5"/></g>
+<g class="head"><circle cx="50" cy="38" r="30"/></g>
+<g class="face eye-normal"><circle class="eye" cx="39" cy="36" r="4"/><circle class="eye" cx="61" cy="36" r="4"/></g>
+<g class="face eye-happy"><path d="M33 38 Q39 30 45 38" fill="none"/><path d="M55 38 Q61 30 67 38" fill="none"/></g>
+<path class="mouth" d="M40 50 Q50 57 60 50" fill="none"/>
+</svg><div><p class="tag">IoT · Sistem absensi pintar</p><h1 class="dh">Absensi IoT e-KTP</h1></div></div><p class="lead">Absensi berbasis kartu e-KTP: ESP32 + RC522 mengirim pindaian lewat MQTT ke Node-RED dan API Laravel.</p>
 <dl class="meta"><div><dt>Peran</dt><dd>Perancang alur perangkat ke server dan aturan absensi (tim kelompok 4 IoT TI-E).</dd></div><div><dt>Periode</dt><dd>Nov 2026</dd></div></dl>
 <div class="chips"><span>ESP32</span><span>RC522</span><span>MQTT (EMQX)</span><span>Node-RED</span><span>Laravel</span><span>MySQL/SQLite</span></div>
 <h2>Latar belakang</h2><p>Absensi manual rawan titip dan lambat direkap.</p>
 <h2>Fitur</h2><ul><li>Firmware: baca kartu, debounce UID sama, publish MQTT, tunggu respons, umpan balik LCD/LED/buzzer</li><li>Server: cek kunci perangkat, UID terdaftar, hari libur, jendela waktu, hasil tepat waktu/terlambat/absen</li></ul>
-<h2>Hasil dan verifikasi</h2><ul><li>Menjadi dasar topik skripsi: platform multi-tenant dengan verifikasi e-KTP dan wajah</li></ul>
+<h2>Hasil dan verifikasi</h2><ul><li>Menjadi dasar topik skripsi: platform multi-tenant dengan verifikasi e-KTP dan wajah</li></ul><h2>Video demo</h2><video class="demo-video" controls preload="metadata" playsinline src="../assets/video/absensi-ektp-demo.mp4"></video>
 <h2>Galeri</h2><div class="gal"><figure class="rv"><a href="../img/absensi-ektp/01.jpg"><img src="../img/absensi-ektp/01.jpg" alt="Arsitektur sistem." loading="lazy"></a><figcaption>Arsitektur sistem.</figcaption></figure><figure class="rv"><a href="../img/absensi-ektp/02.jpg"><img src="../img/absensi-ektp/02.jpg" alt="Flowchart firmware perangkat." loading="lazy"></a><figcaption>Flowchart firmware perangkat.</figcaption></figure><figure class="rv"><a href="../img/absensi-ektp/03.jpg"><img src="../img/absensi-ektp/03.jpg" alt="Flowchart logika absensi di server." loading="lazy"></a><figcaption>Flowchart logika absensi di server.</figcaption></figure><figure class="rv"><a href="../img/absensi-ektp/04.jpg"><img src="../img/absensi-ektp/04.jpg" alt="Pinout ESP32 DevKit V1." loading="lazy"></a><figcaption>Pinout ESP32 DevKit V1.</figcaption></figure></div>
-<div class="pn"><a href="kos-gopi.html">← Sistem Manajemen Kos (Kos Gopi)</a><a href="wishvault.html">WishVault →</a></div></main><footer><div class="wrap">© 2026 Hasan Huzaifi</div></footer><script>const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add("in")),{threshold:.1});document.querySelectorAll(".rv").forEach(el=>io.observe(el));</script></body></html>
+<div class="pn"><a href="kos-gopi.html">← Sistem Manajemen Kos (Kos Gopi)</a><a href="wishvault.html">WishVault →</a></div></main><footer><div class="wrap">© 2026 Hasan Huzaifi — dibuat dengan secangkir kopi dan banyak commit</div></footer><script>
+const io=new IntersectionObserver(e=>e.forEach(x=>x.isIntersecting&&x.target.classList.add("in")),{threshold:.1});
+document.querySelectorAll(".rv").forEach(el=>io.observe(el));
+const m=document.querySelector(".mascot-float"), bubble=document.getElementById("say");
+if(m&&bubble){
+  const po=new IntersectionObserver(e=>e.forEach(x=>{
+    if(x.isIntersecting){const t=x.target.dataset.say;if(t){bubble.textContent=t;bubble.classList.add("show");m.classList.add("poked");}}
+    else{m.classList.remove("poked");}
+  }),{threshold:.55});
+  document.querySelectorAll(".poke-target").forEach(el=>po.observe(el));
+}
+const SAYINGS=["Halo! 👋","Coba scroll ke bawah.","Semua ini saya bangun sendiri.","Ada yang mau ditanyakan?","Klik lagi, saya suka itu."];
+document.querySelectorAll(".mascot-buddy, .mascot-doc").forEach(el=>{
+  el.style.cursor="pointer";
+  el.addEventListener("click",()=>{
+    el.classList.add("poked");
+    if(bubble){bubble.textContent=SAYINGS[Math.floor(Math.random()*SAYINGS.length)];bubble.classList.add("show");}
+    setTimeout(()=>el.classList.remove("poked"),600);
+  });
+});
+</script></body></html>
