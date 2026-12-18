@@ -84,34 +84,22 @@ footer{padding:26px 0;font-size:14px;color:var(--mute);font-family:var(--serif);
 .mk-grid li:nth-child(even){transform:rotate(1deg)}
 .mk-grid li:nth-child(3n){transform:rotate(-.5deg);border-color:var(--acc2)}
 
-/* Maskot geometris + interaksi */
-.mascot{width:72px;height:88px;flex-shrink:0}
-.mascot .body,.mascot .arm{fill:var(--acc2)}
-.mascot .head{fill:#e8b894;stroke:var(--ink);stroke-width:2}
-.mascot .body rect{stroke:var(--ink)}
-.mascot .body,.mascot .arm{stroke:var(--ink);stroke-width:2}
-.mascot .eye{fill:var(--ink)}
-.mascot .mouth{stroke:var(--ink);stroke-width:2.5;stroke-linecap:round}
-.mascot .eye-happy{display:none}
-.mascot .eye-happy path{stroke:var(--ink);stroke-width:3;stroke-linecap:round}
-.mascot.happy .eye-normal{display:none}.mascot.happy .eye-happy{display:block}
-.mascot .arm{transform-origin:52px 70px;transition:transform .5s cubic-bezier(.34,1.56,.64,1)}
-.mascot.poked .arm{transform:rotate(-55deg)}
-.mascot-float{position:sticky;top:90px;float:right;margin:-10px 0 20px 20px;animation:bob 3.2s ease-in-out infinite}
-@keyframes bob{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-8px) rotate(2deg)}}
-.say-bubble{position:fixed;right:28px;bottom:28px;max-width:260px;background:var(--ink);color:var(--bg);padding:14px 18px;border-radius:16px 16px 2px 16px;font:20px var(--serif);opacity:0;transform:translateY(12px) scale(.9);transition:.35s;pointer-events:none;z-index:20;border:2px solid var(--acc)}
+/* Maskot pixel-art + interaksi */
+.mascot{width:72px;height:88px;flex-shrink:0;image-rendering:pixelated;object-fit:contain;transition:transform .35s cubic-bezier(.34,1.56,.64,1)}
+.mascot.poked{transform:scale(1.08) rotate(-2deg)}
+.mascot-float{position:sticky;top:90px;float:right;margin:-10px 0 20px 20px;animation:bob 3.6s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.say-bubble{position:fixed;right:28px;bottom:28px;max-width:260px;background:var(--ink);color:var(--bg);padding:14px 18px;border-radius:16px 16px 2px 16px;font:16px var(--sans);font-weight:500;opacity:0;transform:translateY(12px) scale(.96);transition:.35s;pointer-events:none;z-index:20}
 .say-bubble.show{opacity:1;transform:none}
 .dh-row{display:flex;align-items:flex-end;gap:16px}
 .dh-row .mascot{margin-bottom:2px}
-.mascot-doc{width:60px;height:74px;animation:bob 4s ease-in-out infinite}
+.mascot-doc{width:60px;height:74px}
 
 /* Tentang + foto + maskot berdampingan */
 .about{display:grid;grid-template-columns:280px 1fr;gap:56px;align-items:center}
 .about-photo-wrap{position:relative;width:100%}
 .about-photo{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:150px 20px 150px 20px/20px 150px 20px 150px;border:3px solid var(--ink);box-shadow:8px 10px 0 0 var(--ink);transform:rotate(-2deg)}
-.tape{position:absolute;width:90px;height:34px;background:var(--tape);opacity:.85;top:-14px;left:50%;transform:translateX(-50%) rotate(-5deg);box-shadow:0 2px 4px rgba(0,0,0,.2);z-index:2}
-.mascot-buddy{position:absolute;bottom:-22px;right:-28px;width:92px;height:112px;animation:bob 3.6s ease-in-out infinite;filter:drop-shadow(3px 4px 0 var(--ink))}
-.scribble{font:24px var(--serif);color:var(--acc);margin-top:14px;transform:rotate(-2deg)}
+.mascot-buddy{position:absolute;bottom:-18px;right:-24px;width:84px;height:102px;animation:bob 4s ease-in-out infinite;filter:drop-shadow(2px 3px 0 rgba(0,0,0,.15))}
 
 @media(max-width:820px){
   .feat{grid-template-columns:1fr;gap:24px}.feat:nth-child(even) .shot{order:0}
@@ -123,6 +111,6 @@ footer{padding:26px 0;font-size:14px;color:var(--mute);font-family:var(--serif);
   .about{grid-template-columns:1fr}.about-photo{max-width:240px;margin:0 auto;display:block}
   .about-photo-wrap{max-width:240px;margin:0 auto}
   .say-bubble{left:16px;right:16px;max-width:none}
-  .mascot-buddy{width:68px;height:82px;right:-10px;bottom:-16px}
+  .mascot-buddy{width:64px;height:78px;right:-8px;bottom:-14px}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
